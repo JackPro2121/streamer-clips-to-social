@@ -81,7 +81,8 @@
     "rkWuumbbcm0",
     "iD-PTIrZeXI",
     "xuiRj4M1lfI",
-    "EvQsm3loY4I"
+    "EvQsm3loY4I",
+    "cgVFfKq6Py0"
   ],
   "attempts": {
     "xorMK89ttdg": 1,
@@ -109,8 +110,7 @@
     "ETWvry6twFA": 3,
     "2EFPBHXqPbI": 3,
     "0TGLrGv8yMQ": 3,
-    "xuiRj4M1lfI": 3,
-    "cgVFfKq6Py0": 1
+    "xuiRj4M1lfI": 3
   },
   "errors": {
     "xorMK89ttdg": "no timed transcript available",
@@ -138,7 +138,6 @@
     "ETWvry6twFA": "produced no publishable clip",
     "2EFPBHXqPbI": "no timed transcript available",
     "0TGLrGv8yMQ": "no timed transcript available",
-    "xuiRj4M1lfI": "produced no publishable clip",
-    "cgVFfKq6Py0": "produced no publishable clip"
+    "xuiRj4M1lfI": "produced no publishable clip"
   }
 }
