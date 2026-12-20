@@ -121,7 +121,8 @@
     "2EFPBHXqPbI": 3,
     "0TGLrGv8yMQ": 3,
     "xuiRj4M1lfI": 3,
-    "bLbUf0ziQBE": 2
+    "bLbUf0ziQBE": 2,
+    "8HacYIVWwh4": 1
   },
   "errors": {
     "xorMK89ttdg": "no timed transcript available",
@@ -150,6 +151,7 @@
     "2EFPBHXqPbI": "no timed transcript available",
     "0TGLrGv8yMQ": "no timed transcript available",
     "xuiRj4M1lfI": "produced no publishable clip",
-    "bLbUf0ziQBE": "produced no publishable clip"
+    "bLbUf0ziQBE": "produced no publishable clip",
+    "8HacYIVWwh4": "produced no publishable clip"
   }
 }
