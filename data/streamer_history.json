@@ -130,7 +130,8 @@
     "bLbUf0ziQBE": 2,
     "8HacYIVWwh4": 3,
     "_DSd-dvq81c": 3,
-    "CZJQfl49SfM": 1
+    "CZJQfl49SfM": 1,
+    "QhNNWsGW_Qs": 1
   },
   "errors": {
     "xorMK89ttdg": "no timed transcript available",
@@ -162,6 +163,7 @@
     "bLbUf0ziQBE": "produced no publishable clip",
     "8HacYIVWwh4": "produced no publishable clip",
     "_DSd-dvq81c": "produced no publishable clip",
-    "CZJQfl49SfM": "no timed transcript available"
+    "CZJQfl49SfM": "no timed transcript available",
+    "QhNNWsGW_Qs": "produced no publishable clip"
   }
 }
